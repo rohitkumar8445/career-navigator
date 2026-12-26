@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Career Navigator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AI Career Navigator</h1>
+  <p>Apni skills likho aur roadmap pao</p>
+
+  <form id="form">
+    <label for="name">Name</label>
+    <input id="name" placeholder="Aapka naam" required>
+
+    <label for="role">Target Role</label>
+    <select id="role">
+      <option>Web Developer</option>
+      <option>Python Developer</option>
+      <option>Data Analyst</option>
+    </select>
+
+    <label for="skills">Aapki Skills</label>
+    <textarea id="skills" rows="5" placeholder="html, css, python" required></textarea>
+
+    <button>Roadmap Banao</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
